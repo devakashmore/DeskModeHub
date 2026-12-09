@@ -1,0 +1,112 @@
+{
+  "guides": [
+    {
+      "id": "choose-computer-mouse",
+      "title": "How to Choose a Computer Mouse for Work, Ergonomics, or Gaming",
+      "category": "Computer Mouse",
+      "categoryPage": "/computer-mouse.html",
+      "readTime": "5 min guide",
+      "summary": "Understand grip styles, wireless connectivity, polling rates, and ergonomic angles before picking your next everyday mouse.",
+      "takeaways": [
+        "Match mouse size and contour to your grip style (palm, claw, or fingertip).",
+        "Look for dual 2.4 GHz + Bluetooth connectivity if you switch between a desktop and laptop.",
+        "Vertical ergonomic mice reduce forearm twisting, while lightweight symmetrical mice excel at fast cursor movement.",
+        "Always confirm whether rechargeable batteries use USB-C and check left/right hand compatibility."
+      ],
+      "sections": [
+        {
+          "heading": "1. Start with comfort and grip style",
+          "body": "A mouse you hold for 6 to 8 hours a day should support your hand without forcing fingers to curl tightly or hang off the front edge. Palm-grip users generally prefer sculpted ergonomic bodies, while claw and fingertip users often prefer shorter, lighter shapes."
+        },
+        {
+          "heading": "2. Wired vs 2.4 GHz wireless vs Bluetooth",
+          "body": "Bluetooth avoids taking up a USB port and works cleanly on laptops, whereas a dedicated 2.4 GHz USB receiver offers lower latency and steadier wake-from-sleep reliability for desktops and gaming."
+        },
+        {
+          "heading": "3. Features that actually matter",
+          "body": "Focus on smooth scroll wheels, side thumb buttons for browser navigation, and reliable PTFE feet rather than extreme maximum DPI numbers you will rarely use above 1600–3200 DPI."
+        }
+      ]
+    },
+    {
+      "id": "mechanical-vs-wireless-keyboards",
+      "title": "Mechanical vs Low-Profile Wireless Keyboards: Which Fits Your Desk?",
+      "category": "Keyboards",
+      "categoryPage": "/keyboards.html",
+      "readTime": "6 min guide",
+      "summary": "Compare keyboard layouts (65%, 75%, TKL, full-size), switch feel, noise levels, and multi-device pairing.",
+      "takeaways": [
+        "75% and TKL layouts keep arrow keys while freeing valuable mouse movement space.",
+        "Linear switches feel smooth and fast; tactile switches give a subtle bump; clicky switches are loudest.",
+        "Shared offices and video calls often favor quiet low-profile scissor switches or dampened mechanical builds.",
+        "Check Mac/Windows layout legends and hot-swappable switch support before buying."
+      ],
+      "sections": [
+        {
+          "heading": "1. Pick the layout for your workflow",
+          "body": "If you work in spreadsheets all day, a full-size or 96% board with a numpad saves time. For coding, writing, and gaming, 75% or tenkeyless (TKL) layouts center your shoulders better and bring your mouse closer."
+        },
+        {
+          "heading": "2. Understand switch types and sound",
+          "body": "Mechanical switches let you tailor typing feedback, but un-dampened boards can echo on hollow desks. A desk mat plus tactile or silent linear switches dramatically improves office acoustics."
+        },
+        {
+          "heading": "3. Battery and dual-OS support",
+          "body": "If you pair across a work laptop and personal desktop, prioritize tri-mode keyboards with quick host-switching keys and clear Windows/macOS modifier toggles."
+        }
+      ]
+    },
+    {
+      "id": "headphones-office-vs-gaming",
+      "title": "Choosing Headphones for Focused Office Work, Calls, and Gaming",
+      "category": "Headphones",
+      "categoryPage": "/headphones.html",
+      "readTime": "5 min guide",
+      "summary": "Learn when active noise cancellation helps, why Bluetooth mics drop audio quality on calls, and what makes a headset comfortable all day.",
+      "takeaways": [
+        "Bluetooth headphones often switch to lower-fidelity hands-free audio when the mic activates; USB dongles avoid that.",
+        "Over-ear closed-back cushions block office chatter best, while breathable cloth pads stay cooler during long sessions.",
+        "Physical mute buttons and flip-to-mute boom mics are practical lifesavers during daily meetings.",
+        "Check clamping force and glasses comfort alongside battery ratings."
+      ],
+      "sections": [
+        {
+          "heading": "1. Calls and meetings vs deep music focus",
+          "body": "Consumer ANC headphones excel at blocking steady background hum, while dedicated office or gaming headsets with boom microphones and USB dongles deliver noticeably clearer speech and lower latency."
+        },
+        {
+          "heading": "2. Comfort over 4+ hours",
+          "body": "Weight distribution across the headband and earcup depth matter more than spec-sheet driver diameters. Look for replaceable earpads so your headphones stay hygienic for years."
+        }
+      ]
+    },
+    {
+      "id": "ergonomic-desk-accessories-checklist",
+      "title": "The Practical Desk Setup Checklist: Stands, USB-C Hubs, Webcams & Cables",
+      "category": "Computer Accessories",
+      "categoryPage": "/computer-accessories.html",
+      "readTime": "4 min guide",
+      "summary": "Small foundational upgrades that improve posture, streamline single-cable laptop docking, and tidy visual clutter.",
+      "takeaways": [
+        "Raising a laptop screen to eye level requires pairing a stand with an external keyboard and mouse.",
+        "Verify 4K 60Hz HDMI and exact Power Delivery wattage before buying a USB-C hub.",
+        "Monitor-mounted webcams with physical shutters give better eye contact than low laptop webcams.",
+        "Clamp-on under-desk cable trays keep power bricks accessible without drilling into your desk."
+      ],
+      "sections": [
+        {
+          "heading": "1. Fix screen height first",
+          "body": "Looking down at a laptop screen strains your neck within hours. An aluminum riser places your display and webcam at eye height while opening desk space underneath."
+        },
+        {
+          "heading": "2. One-cable desk docking",
+          "body": "Check your laptop's USB-C port specs for DisplayPort Alt Mode and charging wattage. A well-matched hub lets you connect display, power, and peripherals in seconds."
+        },
+        {
+          "heading": "3. Route cables with slack",
+          "body": "Group monitor and power cables inside an under-desk tray, leaving extra slack if you use a sit-stand desk so nothing pulls tight at full height."
+        }
+      ]
+    }
+  ]
+}

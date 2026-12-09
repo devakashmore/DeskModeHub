@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Gaming headset with boom microphone illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <ellipse cx="300" cy="332" rx="115" ry="18" fill="#cbd5e1" opacity="0.55"/>
+  <path d="M192 222 C192 104, 408 104, 408 222" fill="none" stroke="#0f172a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M235 128 C275 110, 325 110, 365 128" fill="none" stroke="#14b8a6" stroke-width="8" stroke-linecap="round"/>
+  <rect x="168" y="198" width="52" height="98" rx="22" fill="#172033" stroke="#14b8a6" stroke-width="3"/>
+  <rect x="208" y="208" width="22" height="78" rx="11" fill="#334155"/>
+  <rect x="380" y="198" width="52" height="98" rx="22" fill="#172033" stroke="#14b8a6" stroke-width="3"/>
+  <rect x="370" y="208" width="22" height="78" rx="11" fill="#334155"/>
+  <!-- Boom mic -->
+  <path d="M190 278 C196 312, 232 326, 272 322" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <rect x="266" y="314" width="22" height="14" rx="7" fill="#0f766e"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Ergonomic aluminum laptop stand illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <ellipse cx="300" cy="316" rx="145" ry="18" fill="#cbd5e1" opacity="0.55"/>
+  <!-- Base -->
+  <rect x="175" y="294" width="250" height="14" rx="7" fill="#94a3b8"/>
+  <!-- Support arms -->
+  <polygon points="220,294 285,180 308,180 248,294" fill="#64748b"/>
+  <polygon points="330,294 375,180 398,180 356,294" fill="#94a3b8"/>
+  <!-- Top tray angled -->
+  <polygon points="180,214 405,134 422,150 198,232" fill="#cbd5e1"/>
+  <!-- Laptop silhouette -->
+  <polygon points="188,208 398,132 406,142 196,218" fill="#172033"/>
+  <polygon points="392,135 450,70 462,78 404,142" fill="#0f766e"/>
+  <circle cx="300" cy="216" r="6" fill="#14b8a6"/>
+</svg>

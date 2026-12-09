@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Wireless ANC over-ear headphones illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <ellipse cx="300" cy="332" rx="115" ry="18" fill="#cbd5e1" opacity="0.55"/>
+  <path d="M196 226 C196 112, 404 112, 404 226" fill="none" stroke="#172033" stroke-width="22" stroke-linecap="round"/>
+  <path d="M216 146 C265 112, 335 112, 384 146" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <!-- Left earcup -->
+  <rect x="174" y="204" width="46" height="92" rx="23" fill="#0f766e"/>
+  <rect x="206" y="212" width="24" height="76" rx="12" fill="#172033"/>
+  <!-- Right earcup -->
+  <rect x="380" y="204" width="46" height="92" rx="23" fill="#0f766e"/>
+  <rect x="370" y="212" width="24" height="76" rx="12" fill="#172033"/>
+  <circle cx="197" cy="250" r="12" fill="#14b8a6" opacity="0.35"/>
+  <circle cx="403" cy="250" r="12" fill="#14b8a6" opacity="0.35"/>
+</svg>

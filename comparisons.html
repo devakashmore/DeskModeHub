@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare desk gear side by side using interactive specification tables and feature differences on DeskModeHub.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Product Comparisons — Side-by-Side Tables | DeskModeHub</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/output.css">
+</head>
+<body class="bg-soft/40 text-ink antialiased">
+  <!-- Shared header mounted by src/components/layout.js -->
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="border-b border-slate-100 bg-soft py-12 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="text-xs font-extrabold uppercase tracking-[.18em] text-brand">Side-by-Side Comparison Tool</p>
+        <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">Compare Products &amp; Feature Differences</h1>
+        <p class="mt-3 max-w-2xl text-sm leading-6 text-muted sm:text-base">
+          Choose up to three products from the catalogue (or click a category preset) to compare specifications, pros, and cons in one table.
+        </p>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+      <!-- Presets & Controls -->
+      <div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Quick presets:</span>
+            <button type="button" data-compare-preset="mouse" class="rounded-full border border-slate-200 bg-soft px-3.5 py-1.5 text-xs font-bold text-ink transition hover:border-brand hover:text-brand">Computer Mice</button>
+            <button type="button" data-compare-preset="keyboard" class="rounded-full border border-slate-200 bg-soft px-3.5 py-1.5 text-xs font-bold text-ink transition hover:border-brand hover:text-brand">Keyboards</button>
+            <button type="button" data-compare-preset="headphones" class="rounded-full border border-slate-200 bg-soft px-3.5 py-1.5 text-xs font-bold text-ink transition hover:border-brand hover:text-brand">Headphones</button>
+            <button type="button" data-compare-preset="accessories" class="rounded-full border border-slate-200 bg-soft px-3.5 py-1.5 text-xs font-bold text-ink transition hover:border-brand hover:text-brand">Accessories</button>
+          </div>
+          <div class="flex items-center gap-4">
+            <label class="inline-flex cursor-pointer items-center gap-2 text-xs font-bold text-ink">
+              <input id="diffOnlyToggle" type="checkbox" class="h-4 w-4 rounded border-slate-300 text-brand focus:ring-brand">
+              <span>Highlight differences only</span>
+            </label>
+            <button type="button" id="clearComparePageBtn" class="text-xs font-bold text-slate-500 underline hover:text-ink">Clear selection</button>
+          </div>
+        </div>
+
+        <div class="mt-5 grid gap-4 md:grid-cols-3">
+          <div>
+            <label for="compareSlot0" class="block text-xs font-bold uppercase tracking-wider text-slate-500">Product 1</label>
+            <select id="compareSlot0" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-soft px-3.5 py-2.5 text-sm font-semibold text-ink outline-none focus:border-brand"></select>
+          </div>
+          <div>
+            <label for="compareSlot1" class="block text-xs font-bold uppercase tracking-wider text-slate-500">Product 2</label>
+            <select id="compareSlot1" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-soft px-3.5 py-2.5 text-sm font-semibold text-ink outline-none focus:border-brand"></select>
+          </div>
+          <div>
+            <label for="compareSlot2" class="block text-xs font-bold uppercase tracking-wider text-slate-500">Product 3 (Optional)</label>
+            <select id="compareSlot2" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-soft px-3.5 py-2.5 text-sm font-semibold text-ink outline-none focus:border-brand"></select>
+          </div>
+        </div>
+      </div>
+
+      <div id="comparisonTableWrap" class="mt-8"></div>
+
+      <div id="compareDisclosure" class="mt-8 rounded-2xl border border-slate-200 bg-white px-5 py-4"></div>
+    </section>
+  </main>
+
+  <!-- Shared footer mounted by src/components/layout.js -->
+  <div id="site-footer"></div>
+  <!-- Interactive comparison table controller: src/pages/comparisons.js -->
+  <script type="module" src="/src/pages/comparisons.js"></script>
+</body>
+</html>

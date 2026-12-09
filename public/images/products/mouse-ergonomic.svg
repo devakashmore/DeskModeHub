@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Wireless ergonomic mouse illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <ellipse cx="300" cy="316" rx="115" ry="22" fill="#cbd5e1" opacity="0.55"/>
+  <path d="M235 280 C225 225, 240 120, 305 110 C368 100, 392 185, 382 268 C376 305, 338 315, 298 314 C258 313, 242 302, 235 280 Z" fill="#172033"/>
+  <path d="M250 265 C242 220, 255 132, 305 124 C340 119, 362 152, 366 205 L248 212 Z" fill="#23324d"/>
+  <line x1="305" y1="120" x2="305" y2="208" stroke="#0f172a" stroke-width="4"/>
+  <rect x="298" y="146" width="14" height="34" rx="7" fill="#0f766e"/>
+  <circle cx="305" cy="196" r="4" fill="#14b8a6"/>
+  <path d="M232 238 C218 242, 214 268, 228 282 C236 289, 248 292, 256 288" fill="#0f766e" opacity="0.9"/>
+  <rect x="234" y="216" width="8" height="18" rx="4" fill="#94a3b8"/>
+  <rect x="234" y="240" width="8" height="18" rx="4" fill="#94a3b8"/>
+</svg>

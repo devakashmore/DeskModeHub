@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="7-in-1 USB-C multiport hub illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <ellipse cx="310" cy="296" rx="155" ry="20" fill="#cbd5e1" opacity="0.55"/>
+  <!-- Cable -->
+  <path d="M168 232 C125 232, 110 190, 145 170 C175 154, 195 162, 206 168" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <rect x="198" y="154" width="34" height="24" rx="5" fill="#172033"/>
+  <rect x="232" y="160" width="14" height="12" rx="2" fill="#94a3b8"/>
+  <!-- Hub body -->
+  <rect x="166" y="196" width="286" height="74" rx="14" fill="#172033"/>
+  <rect x="176" y="206" width="266" height="54" rx="9" fill="#23324d"/>
+  <!-- Ports -->
+  <rect x="198" y="224" width="38" height="18" rx="4" fill="#0f766e"/>
+  <rect x="248" y="224" width="38" height="18" rx="4" fill="#0f766e"/>
+  <rect x="298" y="224" width="26" height="18" rx="4" fill="#64748b"/>
+  <rect x="336" y="226" width="42" height="14" rx="3" fill="#94a3b8"/>
+  <rect x="390" y="227" width="34" height="12" rx="6" fill="#14b8a6"/>
+</svg>

@@ -1,0 +1,512 @@
+{
+  "catalogMeta": {
+    "status": "sample",
+    "notice": "All entries below are clearly marked sample catalogue entries. Verify exact specifications, pricing, availability, and approved Amazon Associates Special Links before publishing.",
+    "lastUpdated": "2026-12-10"
+  },
+  "categories": [
+    {
+      "id": "mouse",
+      "name": "Computer Mouse",
+      "shortName": "Mouse",
+      "page": "/computer-mouse.html",
+      "description": "Wireless, ergonomic, and gaming mice built for comfort and precision.",
+      "subcategories": ["Wireless", "Ergonomic", "Gaming"]
+    },
+    {
+      "id": "keyboard",
+      "name": "Keyboards",
+      "shortName": "Keyboards",
+      "page": "/keyboards.html",
+      "description": "Mechanical, wireless, and gaming keyboards across compact and full layouts.",
+      "subcategories": ["Mechanical", "Wireless", "Gaming"]
+    },
+    {
+      "id": "headphones",
+      "name": "Headphones",
+      "shortName": "Headphones",
+      "page": "/headphones.html",
+      "description": "Wireless, gaming, and office headphones for deep focus and clear calls.",
+      "subcategories": ["Wireless", "Gaming", "Office"]
+    },
+    {
+      "id": "accessories",
+      "name": "Computer Accessories",
+      "shortName": "Accessories",
+      "page": "/computer-accessories.html",
+      "description": "USB hubs, laptop stands, webcams, and cable management essentials.",
+      "subcategories": ["USB Hubs", "Laptop Stands", "Webcams", "Cable Management"]
+    }
+  ],
+  "products": [
+    {
+      "id": "sample-wireless-ergonomic-mouse",
+      "name": "Wireless Ergonomic Mouse (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/mouse-ergonomic.svg",
+      "alt": "Illustration of a sculpted wireless ergonomic computer mouse on a light grey backdrop",
+      "category": "mouse",
+      "categoryLabel": "Computer Mouse",
+      "subcategory": "Ergonomic",
+      "tags": ["Wireless", "Ergonomic", "Office", "Multi-device"],
+      "description": "Sample entry representing a contoured wireless mouse designed for extended office work, thumb support, and multi-device pairing.",
+      "specifications": {
+        "Connectivity": "Sample: 2.4 GHz USB receiver + Bluetooth",
+        "Sensor / DPI": "Sample: Adjustable DPI (verify model listing)",
+        "Buttons": "Sample: 6 programmable buttons (verify)",
+        "Power": "Sample: USB-C rechargeable battery (verify)",
+        "Hand Orientation": "Sample: Right-handed ergonomic contour"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": true,
+      "pros": [
+        "Sample: Contoured palm and thumb rest suited for long desk sessions",
+        "Sample: Dual wireless modes reduce USB port clutter",
+        "Sample: Quiet primary click switches helpful in shared spaces"
+      ],
+      "cons": [
+        "Sample: Right-hand sculpted shape is not ambidextrous",
+        "Sample: Verify exact weight and palm dimensions before purchasing"
+      ],
+      "reviewSummary": "Placeholder review template: Once a specific model is selected and tested, verify sensor tracking surface support, battery endurance, and wrist posture comfort over multi-hour sessions.",
+      "amazonUrl": "https://www.amazon.in/s?k=wireless+ergonomic+mouse",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-vertical-comfort-mouse",
+      "name": "Vertical Ergonomic Mouse (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/mouse-vertical.svg",
+      "alt": "Illustration of a vertical handshake-angle ergonomic mouse",
+      "category": "mouse",
+      "categoryLabel": "Computer Mouse",
+      "subcategory": "Ergonomic",
+      "tags": ["Ergonomic", "Wireless", "Posture"],
+      "description": "Sample entry representing a vertical handshake-grip mouse intended to reduce forearm pronation during repetitive spreadsheet and document workflows.",
+      "specifications": {
+        "Connectivity": "Sample: Wireless 2.4 GHz / Bluetooth (verify)",
+        "Grip Angle": "Sample: ~57° vertical posture angle (verify)",
+        "Sensor / DPI": "Sample: Optical sensor with DPI switch",
+        "Power": "Sample: Rechargeable or AA battery (verify model)",
+        "Compatibility": "Sample: Windows / macOS (verify software)"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Neutral wrist posture compared with flat office mice",
+        "Sample: Thumb-accessible forward/back navigation buttons"
+      ],
+      "cons": [
+        "Sample: Takes a few days to adapt for precision cursor work",
+        "Sample: Taller profile requires careful travel-bag packing"
+      ],
+      "reviewSummary": "Placeholder review template: Verify grip sizing (small/medium vs large hands) and cursor precision before recommending for design or gaming tasks.",
+      "amazonUrl": "https://www.amazon.in/s?k=vertical+wireless+mouse",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-lightweight-gaming-mouse",
+      "name": "Lightweight Wireless Gaming Mouse (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/mouse-gaming.svg",
+      "alt": "Illustration of a lightweight symmetrical wireless gaming mouse with teal accent",
+      "category": "mouse",
+      "categoryLabel": "Computer Mouse",
+      "subcategory": "Gaming",
+      "tags": ["Gaming", "Wireless", "Lightweight"],
+      "description": "Sample entry representing a low-latency symmetrical wireless gaming mouse suited for fast-paced play and clean desk setups.",
+      "specifications": {
+        "Connectivity": "Sample: Low-latency 2.4 GHz + USB-C wired",
+        "Polling Rate": "Sample: Up to 1000 Hz+ (verify model spec)",
+        "Weight": "Sample: Lightweight shell (verify grams)",
+        "Feet / Skates": "Sample: PTFE glide pads",
+        "Shape": "Sample: Symmetrical claw/fingertip profile"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Symmetrical shell works across claw and fingertip grips",
+        "Sample: Detachable paracord charging cable for wired fallback"
+      ],
+      "cons": [
+        "Sample: Minimal thumb support compared with ergonomic office mice",
+        "Sample: Verify battery hours at higher polling rates"
+      ],
+      "reviewSummary": "Placeholder review template: Confirm optical sensor specification, switch actuation feel, and onboard profile memory on the final product listing.",
+      "amazonUrl": "https://www.amazon.in/s?k=lightweight+wireless+gaming+mouse",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-tactile-mechanical-keyboard",
+      "name": "75% Tactile Mechanical Keyboard (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/keyboard-mechanical.svg",
+      "alt": "Illustration of a compact 75 percent mechanical keyboard with dark navy and teal keycaps",
+      "category": "keyboard",
+      "categoryLabel": "Keyboards",
+      "subcategory": "Mechanical",
+      "tags": ["Mechanical", "Wireless", "Compact"],
+      "description": "Sample entry representing a compact 75% mechanical keyboard retaining function keys and arrow keys while freeing extra mouse space.",
+      "specifications": {
+        "Layout": "Sample: 75% compact with arrow & function row",
+        "Switches": "Sample: Hot-swappable tactile/linear options (verify)",
+        "Connectivity": "Sample: Tri-mode USB-C / 2.4 GHz / Bluetooth",
+        "Keycaps": "Sample: PBT double-shot (verify material)",
+        "OS Support": "Sample: Windows & macOS toggle (verify)"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": true,
+      "pros": [
+        "Sample: Space-saving 75% footprint keeps arrow and F-row keys",
+        "Sample: Hot-swap sockets simplify future switch customization"
+      ],
+      "cons": [
+        "Sample: No dedicated numpad for heavy data-entry users",
+        "Sample: Taller front height may benefit from a wrist rest"
+      ],
+      "reviewSummary": "Placeholder review template: Verify stabilizer tuning, acoustic dampening, and macOS/Windows keycap inclusion before final publication.",
+      "amazonUrl": "https://www.amazon.in/s?k=75+percent+mechanical+keyboard",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-wireless-office-keyboard",
+      "name": "Low-Profile Wireless Office Keyboard (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/keyboard-wireless.svg",
+      "alt": "Illustration of a slim low-profile wireless office keyboard",
+      "category": "keyboard",
+      "categoryLabel": "Keyboards",
+      "subcategory": "Wireless",
+      "tags": ["Wireless", "Office", "Low-Profile"],
+      "description": "Sample entry representing a quiet, slim wireless keyboard tailored for multi-device desk switching, video calls, and minimal setups.",
+      "specifications": {
+        "Layout": "Sample: Full-size or TKL slim layout (verify)",
+        "Switch Type": "Sample: Quiet scissor / low-profile switches",
+        "Connectivity": "Sample: Bluetooth multi-host + USB receiver",
+        "Backlighting": "Sample: Adaptive white backlight (verify)",
+        "Power": "Sample: USB-C rechargeable (verify)"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Low wrist angle reduces extension without a wrist rest",
+        "Sample: Quiet keystrokes suited for open offices and calls"
+      ],
+      "cons": [
+        "Sample: Less tactile travel than standard mechanical keyboards",
+        "Sample: Verify whether a wireless dongle is included in the box"
+      ],
+      "reviewSummary": "Placeholder review template: Check key stability, multi-device switching speed, and battery life with backlight enabled.",
+      "amazonUrl": "https://www.amazon.in/s?k=low+profile+wireless+keyboard",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-gaming-mechanical-keyboard",
+      "name": "TKL Linear Gaming Keyboard (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/keyboard-gaming.svg",
+      "alt": "Illustration of a tenkeyless mechanical gaming keyboard with teal lighting strip",
+      "category": "keyboard",
+      "categoryLabel": "Keyboards",
+      "subcategory": "Gaming",
+      "tags": ["Gaming", "Mechanical", "TKL"],
+      "description": "Sample entry representing a tenkeyless gaming keyboard built around fast linear switches, N-key rollover, and a detachable USB-C cable.",
+      "specifications": {
+        "Layout": "Sample: Tenkeyless (TKL / 80%)",
+        "Switches": "Sample: Linear mechanical (verify actuation)",
+        "Connectivity": "Sample: Detachable braided USB-C",
+        "Rollover": "Sample: Full N-key rollover & anti-ghosting",
+        "Frame": "Sample: Aluminum top plate (verify)"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: TKL width leaves generous room for low-DPI mouse sweeps",
+        "Sample: Detachable USB-C cable simplifies desk routing"
+      ],
+      "cons": [
+        "Sample: Wired-only design adds a desk cable to manage",
+        "Sample: Software customization requirements vary by brand"
+      ],
+      "reviewSummary": "Placeholder review template: Verify switch smoothness, onboard lighting controls without bloated software, and build rigidity.",
+      "amazonUrl": "https://www.amazon.in/s?k=tenkeyless+gaming+mechanical+keyboard",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-wireless-anc-headphones",
+      "name": "Wireless ANC Over-Ear Headphones (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/headphones-wireless.svg",
+      "alt": "Illustration of matte wireless active noise cancelling over-ear headphones",
+      "category": "headphones",
+      "categoryLabel": "Headphones",
+      "subcategory": "Wireless",
+      "tags": ["Wireless", "Office", "ANC"],
+      "description": "Sample entry representing closed-back wireless headphones with active noise cancellation for focused desk work, travel, and everyday listening.",
+      "specifications": {
+        "Design": "Sample: Over-ear closed-back",
+        "Connectivity": "Sample: Bluetooth multipoint + 3.5mm/USB-C (verify)",
+        "Noise Control": "Sample: Active Noise Cancellation + transparency",
+        "Microphones": "Sample: Built-in beamforming call mics (verify)",
+        "Battery": "Sample: Verify playback hours with ANC enabled"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": true,
+      "pros": [
+        "Sample: Multipoint Bluetooth lets you switch between laptop and phone",
+        "Sample: Passive + active isolation helps in busy environments"
+      ],
+      "cons": [
+        "Sample: Closed-back earcups can feel warm over multi-hour sessions",
+        "Sample: Verify wired USB audio support for zero-latency calls"
+      ],
+      "reviewSummary": "Placeholder review template: Evaluate clamping force, glasses-wearer comfort, and microphone clarity in noisy rooms before recommending.",
+      "amazonUrl": "https://www.amazon.in/s?k=wireless+anc+over+ear+headphones",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-gaming-headset-mic",
+      "name": "Lightweight Gaming Headset with Boom Mic (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/headphones-gaming.svg",
+      "alt": "Illustration of a gaming headset with detachable boom microphone",
+      "category": "headphones",
+      "categoryLabel": "Headphones",
+      "subcategory": "Gaming",
+      "tags": ["Gaming", "Wireless", "Boom Mic"],
+      "description": "Sample entry representing a low-latency gaming headset featuring breathable earpads and a detachable boom mic for clear team voice chat.",
+      "specifications": {
+        "Design": "Sample: Over-ear with breathable fabric/leatherette pads",
+        "Connectivity": "Sample: 2.4 GHz wireless dongle / 3.5mm (verify)",
+        "Microphone": "Sample: Detachable or flip-to-mute boom mic",
+        "Drivers": "Sample: 40mm–50mm dynamic drivers (verify)",
+        "Weight": "Sample: Lightweight headband (verify grams)"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Dedicated boom mic captures clearer speech than pinhole mics",
+        "Sample: Low-latency wireless dongle avoids Bluetooth audio delay"
+      ],
+      "cons": [
+        "Sample: Less compact for commuting compared with lifestyle headphones",
+        "Sample: Verify console and PC compatibility before ordering"
+      ],
+      "reviewSummary": "Placeholder review template: Check sidetone availability, mic noise rejection, and headband durability on the exact retail model.",
+      "amazonUrl": "https://www.amazon.in/s?k=wireless+gaming+headset+boom+mic",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-office-call-headset",
+      "name": "Office & Meetings Wireless Headset (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/headphones-office.svg",
+      "alt": "Illustration of a streamlined office headset for video meetings and calls",
+      "category": "headphones",
+      "categoryLabel": "Headphones",
+      "subcategory": "Office",
+      "tags": ["Office", "Wireless", "Calls"],
+      "description": "Sample entry representing a comfort-oriented office headset engineered for all-day video meetings, voice clarity, and quick mute controls.",
+      "specifications": {
+        "Design": "Sample: Lightweight on-ear or over-ear (verify)",
+        "Connectivity": "Sample: USB receiver + Bluetooth multipoint",
+        "Microphone": "Sample: Noise-cancelling flip-to-mute mic",
+        "Controls": "Sample: On-ear volume and physical mute switch",
+        "Platform": "Sample: Compatible with Meet, Zoom, Teams"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Dedicated physical mute control prevents meeting mishaps",
+        "Sample: Included USB dongle stabilizes desktop call audio"
+      ],
+      "cons": [
+        "Sample: Tuned primarily for voice clarity over deep music bass",
+        "Sample: On-ear styles isolate less ambient noise than over-ear ANC"
+      ],
+      "reviewSummary": "Placeholder review template: Verify earpad replacement availability and voice pickup performance during keyboard typing.",
+      "amazonUrl": "https://www.amazon.in/s?k=wireless+office+headset+with+microphone",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-usbc-multiport-hub",
+      "name": "7-in-1 USB-C Multi-Port Hub (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/accessory-usbhub.svg",
+      "alt": "Illustration of an anodized aluminum USB-C multi-port hub",
+      "category": "accessories",
+      "categoryLabel": "Computer Accessories",
+      "subcategory": "USB Hubs",
+      "tags": ["USB Hubs", "Connectivity", "Aluminum"],
+      "description": "Sample entry representing a compact aluminum USB-C hub adding HDMI output, USB-A ports, card slots, and Power Delivery pass-through.",
+      "specifications": {
+        "Host Interface": "Sample: Integrated USB-C cable",
+        "Video Output": "Sample: HDMI 4K (verify 30Hz vs 60Hz support)",
+        "Data Ports": "Sample: USB-A 3.0 + SD/microSD reader (verify)",
+        "Power Delivery": "Sample: USB-C PD pass-through (verify wattage)",
+        "Chassis": "Sample: Heat-dissipating aluminum enclosure"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": true,
+      "pros": [
+        "Sample: Expands slim laptop I/O with a single plug",
+        "Sample: Aluminum body helps manage heat under load"
+      ],
+      "cons": [
+        "Sample: Verify HDMI refresh rate (4K 60Hz vs 30Hz) for external monitors",
+        "Sample: Pass-through PD reserves some wattage for the hub itself"
+      ],
+      "reviewSummary": "Placeholder review template: Confirm host laptop USB-C DisplayPort Alt Mode compatibility and sustained transfer stability.",
+      "amazonUrl": "https://www.amazon.in/s?k=usb+c+multiport+hub+4k+60hz",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-aluminum-laptop-stand",
+      "name": "Ergonomic Aluminum Laptop Stand (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/accessory-stand.svg",
+      "alt": "Illustration of a sleek angled aluminum laptop riser stand",
+      "category": "accessories",
+      "categoryLabel": "Computer Accessories",
+      "subcategory": "Laptop Stands",
+      "tags": ["Laptop Stands", "Ergonomic", "Aluminum"],
+      "description": "Sample entry representing a sturdy ventilated laptop stand that raises screen height to eye level when paired with an external keyboard and mouse.",
+      "specifications": {
+        "Material": "Sample: Anodized aluminum with silicone pads",
+        "Compatibility": "Sample: 11\" to 16\" laptops (verify weight limit)",
+        "Adjustability": "Sample: Fixed riser or multi-angle hinge (verify)",
+        "Cooling": "Sample: Open-frame airflow beneath chassis",
+        "Footprint": "Sample: Space underneath for keyboard storage"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Raises webcam and display closer to natural eye level",
+        "Sample: Open cutout keeps laptop intake vents unobstructed"
+      ],
+      "cons": [
+        "Sample: Works best with an external keyboard and mouse",
+        "Sample: Verify hinge stiffness if selecting a folding stand"
+      ],
+      "reviewSummary": "Placeholder review template: Check lip height on the front hooks so it does not press into thin laptop palm rests.",
+      "amazonUrl": "https://www.amazon.in/s?k=aluminum+ergonomic+laptop+stand",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-1080p-desk-webcam",
+      "name": "1080p Autofocus Desk Webcam (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/accessory-webcam.svg",
+      "alt": "Illustration of a compact 1080p monitor-mounted desk webcam with privacy cover",
+      "category": "accessories",
+      "categoryLabel": "Computer Accessories",
+      "subcategory": "Webcams",
+      "tags": ["Webcams", "Office", "Streaming"],
+      "description": "Sample entry representing a monitor-mounted 1080p webcam with autofocus, dual mics, and a physical privacy shutter for daily video meetings.",
+      "specifications": {
+        "Resolution": "Sample: 1080p at 30/60 fps (verify model)",
+        "Focus": "Sample: Autofocus glass lens (verify FOV)",
+        "Privacy": "Sample: Integrated physical lens shutter",
+        "Mount": "Sample: Universal monitor clip + tripod thread",
+        "Connection": "Sample: Plug-and-play USB-A / USB-C"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Significant framing upgrade over low-mounted laptop cameras",
+        "Sample: Physical privacy cover offers instant peace of mind"
+      ],
+      "cons": [
+        "Sample: Low-light image quality depends heavily on desk lighting",
+        "Sample: Verify USB-A vs USB-C cable connector for your machine"
+      ],
+      "reviewSummary": "Placeholder review template: Test exposure handling against bright windows and confirm plug-and-play UVC driver support.",
+      "amazonUrl": "https://www.amazon.in/s?k=1080p+webcam+privacy+shutter",
+      "affiliateUrl": "",
+      "isSampleData": true
+    },
+    {
+      "id": "sample-cable-management-kit",
+      "name": "Under-Desk Cable Management Tray & Clips (Sample)",
+      "brand": "Sample Brand — Unverified",
+      "image": "/images/products/accessory-cables.svg",
+      "alt": "Illustration of an under-desk steel cable management tray with tidy braided cords",
+      "category": "accessories",
+      "categoryLabel": "Computer Accessories",
+      "subcategory": "Cable Management",
+      "tags": ["Cable Management", "Desk Organization"],
+      "description": "Sample entry representing an under-desk cable tray and magnetic/adhesive clip kit to conceal power strips, monitor bricks, and display cords.",
+      "specifications": {
+        "Material": "Sample: Powder-coated steel tray + silicone clips",
+        "Mounting": "Sample: Clamp-on (no-drill) or screw-mount (verify)",
+        "Capacity": "Sample: Holds surge protector + power bricks",
+        "Included Extras": "Sample: Cable sleeves & reusable ties (verify)",
+        "Desk Thickness": "Sample: Verify clamp range for thick desktops"
+      },
+      "price": null,
+      "priceCurrency": "INR",
+      "priceVerified": false,
+      "popularity": null,
+      "featured": false,
+      "pros": [
+        "Sample: Keeps heavy power strips off the floor for easier cleaning",
+        "Sample: Clamp-on designs protect rented or veneer tabletops"
+      ],
+      "cons": [
+        "Sample: Measure desk edge lip and frame clearance before buying",
+        "Sample: Standing desks still need slack in main wall power cords"
+      ],
+      "reviewSummary": "Placeholder review template: Verify load capacity, clamp pad thickness, and width relative to your surge protector.",
+      "amazonUrl": "https://www.amazon.in/s?k=under+desk+cable+management+tray",
+      "affiliateUrl": "",
+      "isSampleData": true
+    }
+  ]
+}

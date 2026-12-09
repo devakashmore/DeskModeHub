@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Vertical ergonomic mouse illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <ellipse cx="305" cy="318" rx="110" ry="20" fill="#cbd5e1" opacity="0.55"/>
+  <path d="M225 292 L370 292 C386 292, 392 312, 370 315 L230 315 C212 315, 212 292, 225 292 Z" fill="#334155"/>
+  <path d="M242 295 C235 230, 265 102, 318 102 C360 102, 378 188, 368 295 Z" fill="#172033"/>
+  <path d="M318 102 C355 106, 374 176, 366 268 L314 268 C312 190, 310 135, 318 102 Z" fill="#23324d"/>
+  <rect x="336" y="148" width="12" height="36" rx="6" fill="#0f766e" transform="rotate(8 342 166)"/>
+  <path d="M250 180 C268 174, 282 195, 276 232 C271 258, 250 264, 240 250 Z" fill="#0f766e" opacity="0.85"/>
+  <circle cx="318" cy="126" r="4" fill="#14b8a6"/>
+</svg>

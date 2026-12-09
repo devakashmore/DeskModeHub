@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Under-desk cable management tray and clips illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <!-- Desk edge -->
+  <rect x="90" y="128" width="420" height="22" rx="6" fill="#cbd5e1"/>
+  <!-- Clamps -->
+  <rect x="148" y="120" width="24" height="72" rx="5" fill="#334155"/>
+  <rect x="428" y="120" width="24" height="72" rx="5" fill="#334155"/>
+  <!-- Tray -->
+  <path d="M135 190 L465 190 L448 265 L152 265 Z" fill="#172033"/>
+  <rect x="165" y="205" width="270" height="44" rx="8" fill="#23324d"/>
+  <!-- Power strip inside -->
+  <rect x="200" y="214" width="160" height="24" rx="5" fill="#f8fafc"/>
+  <circle cx="222" cy="226" r="4" fill="#0f766e"/>
+  <circle cx="246" cy="226" r="4" fill="#334155"/>
+  <circle cx="270" cy="226" r="4" fill="#334155"/>
+  <circle cx="294" cy="226" r="4" fill="#334155"/>
+  <!-- Tidied cables -->
+  <path d="M120 170 C145 170, 155 224, 198 224" fill="none" stroke="#0f766e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M362 226 C420 226, 445 278, 495 278" fill="none" stroke="#14b8a6" stroke-width="7" stroke-linecap="round"/>
+  <!-- Clips row -->
+  <rect x="210" y="295" width="38" height="24" rx="8" fill="#0f766e"/>
+  <rect x="280" y="295" width="38" height="24" rx="8" fill="#172033"/>
+  <rect x="350" y="295" width="38" height="24" rx="8" fill="#0f766e"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Tenkeyless mechanical gaming keyboard illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <rect x="86" y="138" width="428" height="154" rx="16" fill="#0f766e" opacity="0.22" transform="translate(0 8)"/>
+  <rect x="86" y="138" width="428" height="154" rx="16" fill="#0f172a"/>
+  <rect x="96" y="148" width="408" height="134" rx="10" fill="#172033" stroke="#14b8a6" stroke-width="2"/>
+  <rect x="110" y="160" width="290" height="18" rx="4" fill="#27364f"/>
+  <rect x="412" y="160" width="78" height="18" rx="4" fill="#0f766e"/>
+  <rect x="110" y="184" width="290" height="18" rx="4" fill="#334155"/>
+  <rect x="412" y="184" width="78" height="18" rx="4" fill="#27364f"/>
+  <rect x="110" y="208" width="290" height="18" rx="4" fill="#334155"/>
+  <rect x="110" y="232" width="290" height="18" rx="4" fill="#334155"/>
+  <rect x="438" y="232" width="24" height="18" rx="4" fill="#14b8a6"/>
+  <rect x="110" y="256" width="60" height="16" rx="4" fill="#27364f"/>
+  <rect x="176" y="256" width="154" height="16" rx="4" fill="#14b8a6" opacity="0.9"/>
+  <rect x="336" y="256" width="64" height="16" rx="4" fill="#27364f"/>
+  <rect x="412" y="256" width="22" height="16" rx="4" fill="#14b8a6"/>
+  <rect x="439" y="256" width="22" height="16" rx="4" fill="#14b8a6"/>
+  <rect x="466" y="256" width="22" height="16" rx="4" fill="#14b8a6"/>
+</svg>

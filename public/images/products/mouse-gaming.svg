@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Lightweight wireless gaming mouse illustration">
+  <rect width="600" height="400" fill="#f4f7f8"/>
+  <ellipse cx="300" cy="316" rx="108" ry="20" fill="#cbd5e1" opacity="0.55"/>
+  <path d="M245 274 C236 218, 248 112, 300 106 C352 112, 364 218, 355 274 C349 306, 326 314, 300 314 C274 314, 251 306, 245 274 Z" fill="#172033"/>
+  <path d="M254 212 C252 150, 266 116, 300 112 C334 116, 348 150, 346 212 Z" fill="#1e293b"/>
+  <line x1="300" y1="112" x2="300" y2="210" stroke="#0f172a" stroke-width="4"/>
+  <rect x="293" y="142" width="14" height="32" rx="7" fill="#14b8a6"/>
+  <path d="M262 288 C280 298, 320 298, 338 288" fill="none" stroke="#14b8a6" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="300" cy="242" r="10" fill="none" stroke="#0f766e" stroke-width="3"/>
+</svg>

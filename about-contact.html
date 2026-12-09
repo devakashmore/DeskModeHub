@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about DeskModeHub, our editorial and data verification standards, Amazon affiliate disclosure, and contact details.">
+  <meta name="theme-color" content="#ffffff">
+  <title>About &amp; Contact — DeskModeHub</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/output.css">
+</head>
+<body class="bg-soft/40 text-ink antialiased">
+  <!-- Shared header mounted by src/components/layout.js -->
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="border-b border-slate-100 bg-soft py-12 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="text-xs font-extrabold uppercase tracking-[.18em] text-brand">About &amp; Contact</p>
+        <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">About DeskModeHub</h1>
+        <p class="mt-3 max-w-2xl text-sm leading-6 text-muted sm:text-base">
+          A clear, practical workspace gear resource built around transparent product data, straightforward comparisons, and honest disclosure.
+        </p>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-12">
+        <div class="space-y-8 lg:col-span-7">
+          <article class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+            <h2 class="text-xl font-extrabold text-ink">Our Editorial &amp; Data Standards</h2>
+            <p class="mt-3 text-sm leading-7 text-muted">
+              DeskModeHub focuses on computer mice, keyboards, headphones, and desk accessories that make everyday work and play smoother. We never invent prices, star ratings, or unverified product claims.
+            </p>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="font-bold text-brand" aria-hidden="true">✓</span><span>Placeholder entries are explicitly labeled <strong>Sample Data</strong> until retail specifications and prices are verified.</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-bold text-brand" aria-hidden="true">✓</span><span>Comparison tables show only documented attributes and highlight real differences cleanly.</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-bold text-brand" aria-hidden="true">✓</span><span>Ordinary Amazon search links are never disguised as affiliate links.</span></li>
+            </ul>
+          </article>
+
+          <article id="affiliate-disclosure" class="scroll-mt-24 rounded-3xl border border-teal-100 bg-white p-6 sm:p-8">
+            <h2 class="text-xl font-extrabold text-ink">Affiliate Disclosure</h2>
+            <div id="aboutAffiliateBox" class="mt-3"></div>
+          </article>
+
+          <article id="privacy-policy" class="scroll-mt-24 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+            <h2 class="text-xl font-extrabold text-ink">Privacy Notice</h2>
+            <p class="mt-3 text-sm leading-7 text-muted">
+              DeskModeHub is a static website. Your product comparison selections are stored only in your browser's local storage (<code class="rounded bg-soft px-1.5 py-0.5 text-xs">localStorage</code>) so your comparison table persists between pages. We do not run user accounts or collect personal tracking profiles on this site.
+            </p>
+            <p class="mt-3 text-sm leading-7 text-muted">
+              When you click an external link to Amazon, Amazon's own privacy notice and cookie policies apply on their website.
+            </p>
+          </article>
+        </div>
+
+        <aside class="lg:col-span-5">
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8">
+            <h2 class="text-xl font-extrabold text-ink">Contact DeskModeHub</h2>
+            <p class="mt-2 text-sm leading-6 text-muted">
+              Have a product suggestion, correction, or partnership inquiry? Send us a note below.
+            </p>
+
+            <form id="contactForm" class="mt-6 space-y-4" novalidate>
+              <div>
+                <label for="contactName" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Your Name</label>
+                <input id="contactName" name="name" type="text" required placeholder="Alex Morgan" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-soft px-4 py-2.5 text-sm outline-none transition focus:border-brand focus:bg-white">
+              </div>
+
+              <div>
+                <label for="contactEmail" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Email Address</label>
+                <input id="contactEmail" name="email" type="email" required placeholder="you@example.com" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-soft px-4 py-2.5 text-sm outline-none transition focus:border-brand focus:bg-white">
+              </div>
+
+              <div>
+                <label for="contactTopic" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Topic</label>
+                <select id="contactTopic" name="topic" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-soft px-4 py-2.5 text-sm font-semibold text-ink outline-none focus:border-brand focus:bg-white">
+                  <option value="Product Suggestion">Product Suggestion</option>
+                  <option value="Spec / Price Correction">Spec or Price Correction</option>
+                  <option value="General Question">General Question</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="contactMessage" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Message</label>
+                <textarea id="contactMessage" name="message" rows="4" required placeholder="Tell us how we can help..." class="mt-1.5 w-full rounded-xl border border-slate-200 bg-soft px-4 py-2.5 text-sm outline-none transition focus:border-brand focus:bg-white"></textarea>
+              </div>
+
+              <button type="submit" class="w-full rounded-full bg-brand px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-dark">
+                Send Message
+              </button>
+            </form>
+
+            <div id="contactFormStatus" class="hidden" role="status" aria-live="polite"></div>
+
+            <div class="mt-6 border-t border-slate-100 pt-5 text-xs leading-6 text-slate-500">
+              <p><strong class="text-ink">Direct placeholder email:</strong> hello@deskmodehub.example</p>
+              <p class="mt-1">Replace with your live domain email address before publishing.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared footer mounted by src/components/layout.js -->
+  <div id="site-footer"></div>
+  <!-- Affiliate status & static contact form controller: src/pages/about.js -->
+  <script type="module" src="/src/pages/about.js"></script>
+</body>
+</html>
